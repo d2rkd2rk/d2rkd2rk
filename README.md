@@ -1,6 +1,6 @@
 <!-- Animated Cyber Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00D9F5,100:8A2BE2&height=200&section=header&text=Marwan%20Swedan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Digital%20Forensics%20Engineer%20%7C%20CEO%20of%20Provenra&descAlignY=62&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00D9F5,100:8A2BE2&height=200&section=header&text=Marwan%20Swedan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Digital%20Forensics%20Engineer%20%7C%20CEO%20of%20Provenra&descAlignY=62&descSize=15" width="95%" />
 </div>
 
 <!-- Typing SVG Animation -->
